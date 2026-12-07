@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Activities | Company F-2</title>
+    <meta
+      name="description"
+      content="Military preparation, campus involvement, and community service with Company F-2."
+    />
+    <meta name="theme-color" content="#991b1b" />
+    <link rel="icon" type="image/png" href="assets/history/crest-icon.png" />
+    <link rel="apple-touch-icon" href="assets/history/crest-sm.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="activities">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header id="site-header" class="site-header">
+      <nav class="nav container" aria-label="Main">
+        <a class="brand" href="index.html">
+          <img class="brand-mark" src="assets/history/crest-sm.png" alt="" width="40" height="43" />
+          <span class="brand-name">
+            Company F-2
+            <span class="brand-sub">The Fighting Foxes</span>
+          </span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="activities.html" aria-current="page">Activities</a></li>
+          <li><a href="join.html" class="btn btn-small">Join</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-banner">
+        <div class="container">
+          <h1>Culture &amp; Activities</h1>
+          <p class="lead">Work hard, play hard: in the Corps, across campus, and in the community.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <p class="section-lead">
+            Beyond military preparation, Fighting Foxes lead across campus and give back to the community.
+          </p>
+          <div class="gallery-filters" role="group" aria-label="Filter gallery" hidden>
+            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter" data-filter="corps" aria-pressed="false">Corps</button>
+            <button type="button" class="filter" data-filter="campus" aria-pressed="false">Campus</button>
+            <button type="button" class="filter" data-filter="service" aria-pressed="false">Service</button>
+            <button type="button" class="filter" data-filter="outfit" aria-pressed="false">Outfit Life</button>
+          </div>
+          <!--
+            GALLERY PHOTOS: put a photo in assets/gallery/, then add a style attribute to that
+            tile's <figure> pointing at it, for example:
+              <figure class="tile" data-category="campus" style="--img: url('assets/gallery/intramurals.jpg')">
+            Tiles without a photo show a red-and-black background. Clicking a tile with a photo
+            opens it full screen. To add a tile, copy a <figure> block.
+            Size classes: tile-lg (big), tile-wide, tile-tall. Categories: corps, campus, service, outfit.
+          -->
+          <div class="gallery" id="gallery">
+            <figure class="tile tile-lg" data-category="corps">
+              <span class="tile-num" aria-hidden="true">01</span>
+              <figcaption>
+                <span class="tile-tag">Corps</span>
+                <h3>Military Preparation</h3>
+                <p>Army ROTC-affiliated training and leadership development within the Corps of Cadets and the 1st Brigade.</p>
+              </figcaption>
+            </figure>
+            <figure class="tile tile-tall" data-category="service">
+              <span class="tile-num" aria-hidden="true">02</span>
+              <figcaption>
+                <span class="tile-tag">Service</span>
+                <h3>Unsung Hero Foundation</h3>
+                <p>Fighting Foxes support the community through service groups and charitable contributions to the Unsung Hero Foundation.</p>
+              </figcaption>
+            </figure>
+            <figure class="tile" data-category="campus">
+              <span class="tile-num" aria-hidden="true">03</span>
+              <figcaption>
+                <span class="tile-tag">Campus</span>
+                <h3>Student Senate</h3>
+                <p>Fighting Foxes take part in Texas A&amp;M's Student Senate.</p>
+              </figcaption>
+            </figure>
+            <figure class="tile" data-category="campus">
+              <span class="tile-num" aria-hidden="true">04</span>
+              <figcaption>
+                <span class="tile-tag">Campus</span>
+                <h3>Traditions Council</h3>
+                <p>Members are active in the Traditions Council.</p>
+              </figcaption>
+            </figure>
+            <figure class="tile tile-tall" data-category="campus">
+              <span class="tile-num" aria-hidden="true">05</span>
+              <figcaption>
+                <span class="tile-tag">Campus</span>
+                <h3>MSC SCONA</h3>
+                <p>Members take part in MSC SCONA.</p>
+              </figcaption>
+            </figure>
+            <figure class="tile tile-wide" data-category="outfit">
+              <span class="tile-num" aria-hidden="true">06</span>
+              <figcaption>
+                <span class="tile-tag">Outfit Life</span>
+                <h3>Home on the Quad</h3>
+                <p>One of the oldest units on the Quad to have never been disbanded, since 1959.</p>
+              </figcaption>
+            </figure>
+            <figure class="tile tile-tall" data-category="campus">
+              <span class="tile-num" aria-hidden="true">07</span>
+              <figcaption>
+                <span class="tile-tag">Campus</span>
+                <h3>Intramural Sports</h3>
+                <p>Fighting Foxes compete in Texas A&amp;M intramural sports.</p>
+              </figcaption>
+            </figure>
+            <figure class="tile tile-wide" data-category="outfit">
+              <span class="tile-num" aria-hidden="true">08</span>
+              <figcaption>
+                <span class="tile-tag">Outfit Life</span>
+                <h3>Work Hard, Play Hard</h3>
+                <p>The motto that defines the Fighting Foxes.</p>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="mottos" id="mottos">
+            <blockquote class="motto">“Work Hard, Play Hard”</blockquote>
+            <blockquote class="motto">“What's it to ya, Snake?”</blockquote>
+          </div>
+        </div>
+      </section>
+
+      <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+        <button type="button" class="lightbox-close" aria-label="Close">×</button>
+        <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous photo">←</button>
+        <figure>
+          <img alt="" />
+          <figcaption></figcaption>
+        </figure>
+        <button type="button" class="lightbox-nav lightbox-next" aria-label="Next photo">→</button>
+      </dialog>
+    </main>
+
+    <footer id="site-footer" class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-brand"><img class="brand-mark" src="assets/history/crest-sm.png" alt="" width="40" height="43" /> Company F-2 · The Fighting Foxes</p>
+          <p>Texas A&amp;M University Corps of Cadets · College Station, Texas</p>
+          <p>
+            ©
+            <span id="year">2026</span>
+            Company F-2
+          </p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="activities.html">Activities</a>
+          <a href="join.html">Join</a>
+        </nav>
+        <div class="footer-social">
+          <a class="footer-link" href="https://www.instagram.com/fightingfoxcompany/" target="_blank" rel="noopener">
+            Instagram
+          </a>
+          <a class="footer-link" href="https://www.facebook.com/CompanyF2/" target="_blank" rel="noopener">Facebook</a>
+          <a
+            class="footer-link"
+            href="https://www.linkedin.com/in/company-f-2-1a4839381/"
+            target="_blank"
+            rel="noopener"
+          >
+            LinkedIn
+          </a>
+          <a class="footer-link" href="https://linktr.ee/CompanyF2" target="_blank" rel="noopener">Linktree</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/site.js"></script>
+  </body>
+</html>
